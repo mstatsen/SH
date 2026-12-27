@@ -1,0 +1,626 @@
+/* --< highslide.js
+-------------------------------------------------------------------------- */
+.highslide-container div
+{
+  font-family: Verdana, Helvetica;
+  font-size: 10pt;
+}
+
+.alterhighslide-container div
+{
+  font-family: Verdana, Helvetica;
+  font-size: 10pt;
+}
+
+.highslide-container table {background: none;}
+.alterhighslide-container table {background: none;}
+
+
+.highslide
+{
+  outline: none;
+  text-decoration: none;
+}
+
+.alterhighslide
+{
+  outline: none;
+  text-decoration: none;
+}
+
+.highslide img {border: 2px solid #000000;}
+.alterhighslide img {border: 2px solid #cf0000;}
+.highslide:hover img {border: 2px solid #000000;}
+.alterhighslide:hover img {border: 2px solid #cf0000;}
+.highslide-active-anchor img {visibility: hidden;}
+.alterhighslide-active-anchor img {visibility: hidden;}
+
+.hs-gallery
+{
+  padding-left: 2px;
+  padding-right: 2px;
+  padding-bottom: 3px;
+  height: 97%;
+}
+
+.alterhs-gallery
+{
+  padding-left: 2px;
+  padding-right: 2px;
+  padding-bottom: 3px;
+  height: 97%;
+}
+  
+.hs-gallery .highslide-active-anchor img
+{
+  border-color: #000000;
+  visibility: visible;
+  cursor: default;
+}
+
+.alterhs-gallery .highslide-active-anchor img
+{
+  border-color: #cf0000;
+  visibility: visible;
+  cursor: default;
+}
+
+.highslide-image{border: 1px solid #000000;}
+.alterhighslide-image{border: 1px solid #cf0000;}
+.highslide-image:hover{border: 1px solid #000000;}
+.alterhighslide-image:hover{border: 1px solid #cf0000;}
+.highslide-wrapper, .highslide-outline {background: #cfcfcf;}
+.alterhighslide-wrapper, .alterhighslide-outline {background: #000000;}
+.glossy-dark {background: #cfcfcf;}
+.alterglossy-dark {background: #000000;}
+.highslide-image-blur {}
+.alterhighslide-image-blur {}
+
+.highslide-number
+{
+  font-weight: bold;
+  color: #000000;
+  font-size: .9em;
+}
+
+.alterhighslide-number
+{
+  font-weight: bold;
+  color: #cf0000;
+  font-size: .9em;
+}
+
+.highslide-caption
+{
+  display: none;
+  font-size: 1em;
+  padding: 5px;
+}
+
+.alterhighslide-caption
+{
+  display: none;
+  font-size: 1em;
+  padding: 5px;
+}
+
+.highslide-heading
+{
+  display: none;
+  font-weight: bold;
+  margin: 0.4em;
+}
+
+.alterhighslide-heading
+{
+  display: none;
+  font-weight: bold;
+  margin: 0.4em;
+}
+
+.highslide-dimming {background: #000000;}
+.alterhighslide-dimming {background: #cf0000;}
+
+a.highslide-full-expand
+{
+  background: url(../images/box/fullexpand.png) no-repeat;
+  display: block;
+  margin: 0 10px 10px 0;
+  width: 34px;
+  height: 34px;
+  opacity: 0.55;
+}
+
+a.alterhighslide-full-expand
+{
+  background: url(../images/alter/box/fullexpand.png) no-repeat;
+  display: block;
+  margin: 0 10px 10px 0;
+  width: 34px;
+  height: 34px;
+  opacity: 0.55;
+}
+
+a.highslide-full-expand:hover {background: url(../images/box/fullexpandh.png) no-repeat;}
+a.alterhighslide-full-expand:hover {background: url(../images/alter/box/fullexpandh.png) no-repeat;}
+
+.highslide-loading
+{
+  display: block;
+  color: #000000;
+  font-size: 9px;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 3px;
+  border: 1px solid #000000;
+  background-color: #cfcfcf;
+  padding-left: 22px;
+  background-image: url(../images/box/loader.gif);
+  background-repeat: no-repeat;
+  background-position: 3px 1px;
+}
+
+.alterhighslide-loading
+{
+  display: block;
+  color: #cf0000;
+  font-size: 9px;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 3px;
+  border: 1px solid #cf0000;
+  background-color: #000000;
+  padding-left: 22px;
+  background-image: url(../images/alter/box/loader.gif);
+  background-repeat: no-repeat;
+  background-position: 3px 1px;
+}
+
+a.highslide-credits, a.highslide-credits i
+{
+  padding: 2px;
+  color: #000000;
+  text-decoration: none;
+  font-size: 10px;
+}
+
+a.alterhighslide-credits, a.highslide-credits i
+{
+  padding: 2px;
+  color: #cf0000;
+  text-decoration: none;
+  font-size: 10px;
+}
+
+a.highslide-credits:hover, a.highslide-credits:hover i
+{
+  color: #ffffff;
+  background-color: #cfcfcf;
+}
+
+a.alterhighslide-credits:hover, a.highslide-credits:hover i
+{
+  color: #ffffff;
+  background-color: #000000;
+}
+
+.highslide-move, .highslide-move * {cursor: move;}
+.alterhighslide-move, .highslide-move * {cursor: move;}
+
+.highslide-viewport
+{
+  display: none;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background: none;
+  left: 0;
+  top: 0;
+}
+
+.alterhighslide-viewport
+{
+  display: none;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background: none;
+  left: 0;
+  top: 0;
+}
+
+.highslide-overlay {display: none;}
+.alterhighslide-overlay {display: none;}
+
+.hidden-container {display: none;}
+.alterhidden-container {display: none;}
+
+/* Example of a semitransparent, offset closebutton */
+.closebutton
+{
+  position: relative;
+  top: -15px;
+  left: 15px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  background: url(../images/box/close.png);
+}
+
+.alterclosebutton
+{
+  position: relative;
+  top: -15px;
+  left: 15px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  background: url(../images/alter/box/close.png);
+}
+
+
+/*****************************************************************************/
+/* Styles for the HTML popups						     */
+/*****************************************************************************/
+.highslide-html {background-color: #cfcfcf;}
+.alterhighslide-html {background-color: #000000;}
+
+.highslide-html-content
+{
+  display: none;
+  width: 340px;
+  padding: 0 5px 5px 5px;
+  color: #ffffff;
+  position:absolute;
+  top: 50%;
+}
+
+.alterhighslide-html-content
+{
+  display: none;
+  width: 340px;
+  padding: 0 5px 5px 5px;
+  color: #ffffff;
+  position:absolute;
+  top: 50%;
+}
+
+.highslide-header {padding-bottom: 5px;}
+.alterhighslide-header {padding-bottom: 5px;}
+
+.highslide-header ul
+{
+  margin: 0;
+  padding: 0;
+  text-align: right;
+}
+
+.alterhighslide-header ul
+{
+  margin: 0;
+  padding: 0;
+  text-align: right;
+}
+
+.highslide-header ul li
+{
+  display: inline;
+  padding-left: 1em;
+}
+
+.alterhighslide-header ul li
+{
+  display: inline;
+  padding-left: 1em;
+}
+
+.highslide-header ul li.highslide-previous, .highslide-header ul li.highslide-next {display: none;}
+.alterhighslide-header ul li.highslide-previous, .highslide-header ul li.highslide-next {display: none;}
+
+.highslide-header a
+{
+  font-weight: bold;
+  color: #000000;
+  text-decoration: none;
+}
+
+.alterhighslide-header a
+{
+  font-weight: bold;
+  color: #cf0000;
+  text-decoration: none;
+}
+
+.highslide-header a:hover {color: #ffffff;}
+.highslide-header .highslide-move a {cursor: move;}
+.highslide-footer {height: 16px;}
+
+.alterhighslide-header a:hover {color: #ffffff;}
+.alterhighslide-header .highslide-move a {cursor: move;}
+.alterhighslide-footer {height: 16px;}
+
+.highslide-footer .highslide-resize
+{
+  display: block;
+  float: right;
+  margin-top: 5px;
+  height: 11px;
+  width: 11px;
+  background: url(../images/box/resize.gif) no-repeat;
+}
+
+.alterhighslide-footer .highslide-resize
+{
+  display: block;
+  float: right;
+  margin-top: 5px;
+  height: 11px;
+  width: 11px;
+  background: url(../images/alter/box/resize.gif) no-repeat;
+}
+
+.highslide-footer .highslide-resize span {display: none;}
+.highslide-body{}
+.highslide-resize{cursor: nw-resize;}
+
+.alterhighslide-footer .highslide-resize span {display: none;}
+.alterhighslide-body{}
+.alterhighslide-resize{cursor: nw-resize;}
+
+/*****************************************************************************/
+/* Styles for the Individual wrapper class names.*/
+/*****************************************************************************/
+.wide-border{background: #ffffef;}
+.wide-border .highslide-image
+{
+  border-width: 1px;
+  border-color: #000000;
+}
+.wide-border .highslide-caption{padding: 4px 8px 4px 8px;}
+
+.alterwide-border{background: #000000;}
+.alterwide-border .highslide-image
+{
+  border-width: 1px;
+  border-color: #cf0000;
+}
+.alterwide-border .highslide-caption{padding: 4px 8px 4px 8px;}
+
+
+/*****************************************************************************/
+/* for gallary */
+/*****************************************************************************/
+.hs-gallery ul
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.hs-gallery ul li
+{
+  display: block;
+  position: relative;
+  float: left;
+  width: 106px;
+  height: 106px;
+  border: 1px solid #ededed;
+  background: #ededed;
+  margin: 2px;
+  padding: 0;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.hs-gallery ul a
+{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+
+.hs-gallery ul img
+{
+  position: relative;
+  top: -50%;
+  left: -50%;
+}
+
+.alterhs-gallery ul
+{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.alterhs-gallery ul li
+{
+  display: block;
+  position: relative;
+  float: left;
+  width: 106px;
+  height: 106px;
+  border: 1px solid #ededed;
+  background: #ededed;
+  margin: 2px;
+  padding: 0;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.alterhs-gallery ul a
+{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+
+.alterhs-gallery ul img
+{
+  position: relative;
+  top: -50%;
+  left: -50%;
+}
+
+html>/**/body .hs-gallery ul li
+{
+  display: table;
+  text-align: center;
+}
+
+html>/**/body .hs-gallery ul li {text-align: center;}
+
+html>/**/body .hs-gallery ul a
+{
+  position: static;
+  display: table-cell;
+  vertical-align: middle;
+}
+
+html>/**/body .hs-gallery ul img {position: static;}
+
+alterhtml>/**/body .hs-gallery ul li
+{
+  display: table;
+  text-align: center;
+}
+
+alterhtml>/**/body .hs-gallery ul li {text-align: center;}
+
+alterhtml>/**/body .hs-gallery ul a
+{
+  position: static;
+  display: table-cell;
+  vertical-align: middle;
+}
+
+alterhtml>/**/body .hs-gallery ul img {position: static;}
+
+
+.highslide-controls
+{
+  width: 195px;
+  height: 36px;
+  background-color: #ffffcf;
+  border-radius: 12px;
+  border: 1px solid #6f6f6f;
+  margin: 12px 15px 10px 0;
+}
+
+.alterhighslide-controls
+{
+  width: 195px;
+  height: 36px;
+  background-color: #000000;
+  border-radius: 12px;
+  border: 1px solid #660000;
+  margin: 12px 15px 10px 0;
+}
+
+.highslide-controls ul
+{
+  position: relative;
+  left: 5px;
+  height: 34px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.alterhighslide-controls ul
+{
+  position: relative;
+  left: 5px;
+  height: 34px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.highslide-controls li
+{
+  float: left;
+  padding: 4px 0;
+  margin:0;
+  list-style: none;
+}
+
+.alterhighslide-controls li
+{
+  float: left;
+  padding: 4px 0;
+  margin:0;
+  list-style: none;
+}
+
+.highslide-controls a
+{
+  background-image: url(../images/box/controlbar-black-border.png);
+  display: block;
+  float: left;
+  height: 30px;
+  width: 30px;
+  outline: none;
+}
+
+.alterhighslide-controls a
+{
+  background-image: url(../images/alter/box/controlbar-black-border.png);
+  display: block;
+  float: left;
+  height: 30px;
+  width: 30px;
+  outline: none;
+}
+
+.highslide-controls a.disabled{cursor: default;}
+.highslide-controls a.disabled span{cursor: default;}
+.highslide-controls a span{display: none;cursor: pointer;}
+
+.alterhighslide-controls a.disabled{cursor: default;}
+.alterhighslide-controls a.disabled span{cursor: default;}
+.alterhighslide-controls a span{display: none;cursor: pointer;}
+
+
+
+.highslide-controls .highslide-previous    a         {background-position: 0 0;}
+.highslide-controls .highslide-previous    a:hover   {background-position: 0 -30px;}
+.highslide-controls .highslide-previous    a.disabled{background-position: 0 -60px !important;}
+.highslide-controls .highslide-play        a         {background-position: -30px 0;}
+.highslide-controls .highslide-play        a:hover   {background-position: -30px -30px;}
+.highslide-controls .highslide-play        a.disabled{background-position: -30px -60px !important;}
+.highslide-controls .highslide-pause       a         {background-position: -60px 0;}
+.highslide-controls .highslide-pause       a:hover   {background-position: -60px -30px;}
+.highslide-controls .highslide-next        a         {background-position: -90px 0;}
+.highslide-controls .highslide-next        a:hover   {background-position: -90px -30px;}
+.highslide-controls .highslide-next        a.disabled{background-position: -90px -60px !important;}
+.highslide-controls .highslide-move        a         {background-position: -120px 0;}
+.highslide-controls .highslide-move        a:hover   {background-position: -120px -30px;}
+.highslide-controls .highslide-full-expand a         {background-position: -150px 0;}
+.highslide-controls .highslide-full-expand a:hover   {background-position: -150px -30px;}
+.highslide-controls .highslide-full-expand a.disabled{background-position: -150px -60px !important;}
+.highslide-controls .highslide-close       a         {background-position: -180px 0;}
+.highslide-controls .highslide-close       a:hover   {background-position: -180px -30px;}
+
+.alterhighslide-controls .highslide-previous    a         {background-position: 0 0;}
+.alterhighslide-controls .highslide-previous    a:hover   {background-position: 0 -30px;}
+.alterhighslide-controls .highslide-previous    a.disabled{background-position: 0 -60px !important;}
+.alterhighslide-controls .highslide-play        a         {background-position: -30px 0;}
+.alterhighslide-controls .highslide-play        a:hover   {background-position: -30px -30px;}
+.alterhighslide-controls .highslide-play        a.disabled{background-position: -30px -60px !important;}
+.alterhighslide-controls .highslide-pause       a         {background-position: -60px 0;}
+.alterhighslide-controls .highslide-pause       a:hover   {background-position: -60px -30px;}
+.alterhighslide-controls .highslide-next        a         {background-position: -90px 0;}
+.alterhighslide-controls .highslide-next        a:hover   {background-position: -90px -30px;}
+.alterhighslide-controls .highslide-next        a.disabled{background-position: -90px -60px !important;}
+.alterhighslide-controls .highslide-move        a         {background-position: -120px 0;}
+.alterhighslide-controls .highslide-move        a:hover   {background-position: -120px -30px;}
+.alterhighslide-controls .highslide-full-expand a         {background-position: -150px 0;}
+.alterhighslide-controls .highslide-full-expand a:hover   {background-position: -150px -30px;}
+.alterhighslide-controls .highslide-full-expand a.disabled{background-position: -150px -60px !important;}
+.alterhighslide-controls .highslide-close       a         {background-position: -180px 0;}
+.alterhighslide-controls .highslide-close       a:hover   {background-position: -180px -30px;}
